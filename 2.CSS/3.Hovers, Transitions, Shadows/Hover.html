@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hover Over</title>
+   
+    <style>
+        .subscribe-button{
+            background-color: rgb(200, 0, 0);
+            color: white;
+            border: none;
+            height: 36px;
+            width: 105px;
+            border-radius: 2px;
+            cursor: pointer;
+            
+        }
+
+        .subscribe-button:hover{
+            opacity: 0.5;
+        }
+
+        .subscribe-button:active{
+            opacity: 0.2;
+        }
+
+        .join-button{
+          background-color:white;
+          border-color: rgb(73, 176, 202);
+          border-style: solid;
+          border-width: 1px;
+          height: 36px;
+          width: 62px;
+          border-radius: 2px;
+          margin-left: 10px;
+          color: rgb(73, 176, 202);
+          cursor: pointer;
+          /* Transition */
+          transition: 0.8s ;
+          
+
+        }
+         
+        /* Hover &  Active */
+        .join-button:hover{
+            background-color:rgb(73, 176, 202) ;
+            color:white ;
+            
+        }
+        
+        .join-button:active{
+            opacity: 0.5;
+        }
+
+
+        .tweet-button {
+          background-color: rgb(47, 147, 194);
+          color: white;
+          border: none;
+          height: 36px;
+          width: 76px;
+          border-radius: 18px;
+          font-weight: bold;
+          font-size: 15px;
+          cursor: pointer;
+          margin-left: 15px;
+          box-shadow: 5px 5px 12px black;
+        
+        }
+
+
+    </style>
+ 
+
+
+</head>
+<body>
+     <!-- 1- hover , Active -->
+     <button class="subscribe-button">
+        SUBSCRIBE
+    </button>
+
+      <!-- 2. transition -->
+    <button class="join-button">
+    JOIN
+    </button>
+
+      <!-- 3.shadow -->
+    <button class="tweet-button">
+      Tweet
+    </button>
+
+   <!-- Note -->
+    <!--  # {hover} Is pseudo-Class 
+          # transition Not Involve In Hover Over Becouse Not Smothly Out
+          # opacity: 0.5 
+          # transition: 0.8s ;
+          # shadow
+            box-shadow: 10px 10px 10px black
+            Horizontal 10px
+            Vertical 10px
+            Bluer  10px
+            Color black -->
+            
+</body>
+</html>
